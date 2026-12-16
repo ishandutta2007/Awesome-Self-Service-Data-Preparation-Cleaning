@@ -149,6 +149,12 @@ Self-hosted, community-driven data preparation, wrangling, and cleaning tools. T
 * **Key Strengths:** CLI and Python engine for automated, zero-leakage dataset engineering. Built on Polars, it diagnoses missing values and outliers mathematically, isolates transformations to training splits, and exports reproducible pipeline JSON artifacts.  
 * **Best for:** Machine learning engineers needing automated, deterministic tabular data engineering.
 
+### 17. SheetReview [![GitHub_Stars](https://img.shields.io/github/stars/uniqueopensource/unique-sheetreview?style=social&color=white)](https://github.com/uniqueopensource/unique-sheetreview)
+* **Repository:** [uniqueopensource/unique-sheetreview](https://github.com/uniqueopensource/unique-sheetreview) 🌐
+* **Stack:** Python / Jupyter 🐍 | **License:** MIT 📜
+* **Key Strengths:** Checks CSV and XLSX files for data-quality issues and exports a separate workbook with the affected cells marked for review.
+* **Best for:** Analysts who need to review spreadsheet issues before changing the source files.
+
 ---
 
 ## 📊 Comparison at a Glance
@@ -176,6 +182,7 @@ Self-hosted, community-driven data preparation, wrangling, and cleaning tools. T
 | **Openclean** | Apache-2.0 | Library | ❌ | ✅ Python | Python / Pandas | Modular data profiling & cleaning pipelines |
 | **Ciaren** | MIT | Desktop / Web | ✅ (Visual Flow) | ✅ Pandas / Polars | Polars / Pandas | Local visual builder exporting plain Python code |
 | **DATADOC** | MIT | CLI / Library | ❌ (CLI) | ✅ Python / JSON | Polars | Deterministic tabular ML data engineering |
+| **SheetReview** | MIT | Python package / Notebook UI | ❌ | ❌ | Python | CSV and XLSX quality review with an annotated workbook |
 
 ---
 
